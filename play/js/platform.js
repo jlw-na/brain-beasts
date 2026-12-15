@@ -39,7 +39,7 @@ export const STORE = 'amazon';
  */
 export const FULL_GAME_LINKS = {
   appStore: null, // e.g. 'https://apps.apple.com/app/id1234567890'
-  amazon: null,   // e.g. 'https://www.amazon.com/dp/B0XXXXXXXX'
+  amazon: 'https://www.amazon.com.au/dp/B0H2427DYB', // the full game (Amazon Appstore listing, December 2026)
 };
 
 /**

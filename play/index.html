@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-edition="web-lite">
+<head>
+<meta charset="utf-8">
+<title>Brain Beasts Lite: play free in your browser</title>
+<meta name="description" content="A free taster of Brain Beasts, the gentle pet and learning game for children aged 3 to 9. No ads, no accounts, nothing collected: saves stay in your browser.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Brain Beasts">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<!-- Scales the page down on phones before the first layout; see js/fit.js. -->
+<script src="js/fit.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"></div>
+<div id="toast" class="toast"></div>
+<!-- The error safety net loads on its own first, so it still works if the game itself fails to load. -->
+<script type="module" src="js/oops.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

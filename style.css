@@ -208,6 +208,19 @@ li {
   background: var(--accent-dark);
 }
 
+.play-free {
+  margin-top: 18px;
+}
+
+.play-free p {
+  margin: 10px 0 0;
+}
+
+.btn-play {
+  font-size: 1.2rem;
+  padding: 14px 28px;
+}
+
 .shot-subhead {
   margin: 22px 0 12px;
   font-size: 1.05rem;

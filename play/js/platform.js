@@ -39,8 +39,15 @@ export const STORE = 'amazon';
  */
 export const FULL_GAME_LINKS = {
   appStore: null, // e.g. 'https://apps.apple.com/app/id1234567890'
-  amazon: 'https://www.amazon.com.au/dp/B0H2427DYB', // the full game (Amazon Appstore listing, December 2026)
+  // The full game on the Amazon Appstore (December 2026): Amazon Australia for players there, the US store for
+  // everyone else. Same ASIN on both.
+  amazon: inAustralia() ? 'https://www.amazon.com.au/dp/B0H2427DYB' : 'https://www.amazon.com/dp/B0H2427DYB',
 };
+
+/** True when this device's time zone is an Australian one. Worked out on the device: nothing is looked up or sent. */
+function inAustralia() {
+  try { return /^Australia\//.test(Intl.DateTimeFormat().resolvedOptions().timeZone || ''); } catch (e) { return false; }
+}
 
 /**
  * The store page where a grown-up can rate this app (the full game or Lite, from the app's own id), or null where
